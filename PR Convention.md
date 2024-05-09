@@ -6,7 +6,7 @@
 
 e.g. `[#00/prefix] PR 제목`
 
-### [prefix](./Commit%20Convention.md)
+### [prefix](https://github.com/Dreaming-Star/space-star-front/wiki/Commit-Convention)
 
 ## 본문
 
