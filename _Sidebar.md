@@ -12,13 +12,17 @@
   기술문서
 </h2>
 
-<details>
-  <summary>Convention</summary>
+<h4>[Convention]</h4>
 
-  <ul>
-    <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Issue-Convention">Issue Convention</a></li>
-    <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/PR-Convention">PR Convention</a></li>
-    <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Commit-Convention">Commit Convention</a></li>
-    <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Branch-Strategy">Branch Strategy</a></li>
-  </ul>
-</details>
+<ul>
+  <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Issue-Convention">Issue Convention</a></li>
+  <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/PR-Convention">PR Convention</a></li>
+  <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Commit-Convention">Commit Convention</a></li>
+  <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Branch-Strategy">Branch Strategy</a></li>
+</ul>
+
+<h4>[FE]</h4>
+
+<ul>
+  <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/">ㅇㅅㅇ</a></li>
+</ul>
