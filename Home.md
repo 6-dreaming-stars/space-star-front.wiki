@@ -3,8 +3,8 @@
   <h2>Convention</h2>
 
   <ul>
-    <li><a href="./Issue Convention.md">Issue Convention</a></li>
-    <li><a href="./PR Convention.md">PR Convention</a></li>
-    <li><a href="./Commit Convention.md">Commit Convention</a></li>
-    <li><a href="./Branch Strategy.md.md">Branch Strategy</a></li>
+    <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Issue-Convention">Issue Convention</a></li>
+    <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/PR-Convention">PR Convention</a></li>
+    <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Commit-Convention">Commit Convention</a></li>
+    <li><a href="https://github.com/Dreaming-Star/space-star-front/wiki/Branch-Strategy">Branch Strategy</a></li>
   </ul>
